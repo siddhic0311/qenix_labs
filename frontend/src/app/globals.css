@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body {
+    @apply bg-ink-950 text-ink-100 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .input-field {
+    @apply w-full bg-ink-900 border border-ink-700 rounded-lg px-4 py-2.5 text-ink-100 placeholder-ink-500
+           focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500/30
+           transition-all duration-200 text-sm;
+  }
+
+  .btn-primary {
+    @apply w-full bg-amber-500 hover:bg-amber-400 text-ink-950 font-semibold
+           py-2.5 px-6 rounded-lg transition-all duration-200 text-sm
+           active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-ghost {
+    @apply bg-ink-800 hover:bg-ink-700 text-ink-300 hover:text-ink-100
+           py-2 px-4 rounded-lg transition-all duration-200 text-sm font-medium
+           active:scale-95;
+  }
+
+  .btn-danger {
+    @apply bg-rose-500/10 hover:bg-rose-500/20 text-rose-400
+           py-1.5 px-3 rounded-md transition-all duration-200 text-xs font-medium
+           border border-rose-500/20 hover:border-rose-500/40 active:scale-95;
+  }
+
+  .btn-edit {
+    @apply bg-ink-800 hover:bg-ink-700 text-ink-300 hover:text-ink-100
+           py-1.5 px-3 rounded-md transition-all duration-200 text-xs font-medium
+           border border-ink-700 active:scale-95;
+  }
+
+  .card {
+    @apply bg-ink-900 border border-ink-800 rounded-xl p-5 hover:border-ink-600
+           transition-all duration-200;
+  }
+
+  .select-field {
+    @apply bg-ink-900 border border-ink-700 rounded-lg px-3 py-2 text-ink-300
+           focus:outline-none focus:border-amber-500 text-sm cursor-pointer
+           transition-all duration-200 appearance-none pr-8;
+  }
+}
